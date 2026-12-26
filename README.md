@@ -1,16 +1,23 @@
-## Hi there 👋
+# Sergei Zaugolnikov
 
-<!--
-**zaugol/zaugol** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Backend Engineer & Software Architect**
 
-Here are some ideas to get you started:
+I build and modernize backend systems, with 20+ years of hands-on engineering experience across 100+ companies and 100+ web portals. I focus on complex integrations, reliable architecture and maintainable code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Engineering focus
+
+- **Backend:** PHP, OpenSwoole, Go, REST APIs, asynchronous processing
+- **Data:** MySQL, PostgreSQL, schema design, query optimization and migrations
+- **Payments:** direct bank acquiring, payment gateways, EMV 3-D Secure, tokenization and PCI DSS merchant compliance (SAQ D / AOC)
+- **Infrastructure:** Linux, Nginx, distributed monitoring, reliability and legacy modernization
+- **Production AI:** LLM API integrations, document processing and cost-aware workflows
+
+### Selected work
+
+- [Cronly](https://cronly.net) — distributed monitoring and alerting SaaS with Go agents.
+- [Currsy](https://currsy.com) — currency data platform built with PHP/OpenSwoole, MySQL and Vue.js.
+- [Portfolio and case studies](https://zaugol.dev) — production integrations, payment infrastructure, legacy modernization and AI document processing.
+
+My public repositories contain standalone examples. Client production source code remains private.
+
+[Website](https://zaugol.dev) · [LinkedIn](https://www.linkedin.com/in/sergei-zaugolnikov/)
